@@ -294,8 +294,6 @@ https://zuzenean.goienamedia.eus/goiena-telebista.m3u8
 https://streaming.gitb.eus/hls/z.m3u8
 #EXTINF:-1 tvg-id="GuadaTV.es@SD",Guada TV (720p) [Not 24/7]
 https://cloud.streamingconnect.tv/hls/guadatv/guadatv.m3u8
-#EXTINF:-1 tvg-id="Historia.es@HD",Historia HD (1080p)
-https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8
 #EXTINF:-1 tvg-id="ImasTVCiudadReal.es@SD",Imas TV Ciudad Real (1080p) [Not 24/7]
 https://secure3.todostreaming.es/live/imastv-livestream.m3u8
 #EXTINF:-1 tvg-id="InteralmeriaTV.es@SD",Interalmeria TV (1080p)
@@ -702,3 +700,19 @@ http://edge02.cdn.omxx.net/live/es/es/unit/boing/index.m3u8
 http://edge02.cdn.omxx.net/live/es/es/unit/mega/index.m3u8
 #EXTINF:-1 tvg-id="Nova.es@SD",Nova (1080p)
 http://edge02.cdn.omxx.net/live/es/es/unit/nova_hd/index.m3u8
+#EXTINF:-1 tvg-id="WarnerTV.es@SD",Warner TV
+http://edge02.cdn.omxx.net/live/es/es/unit/warner_tv/index.m3u8
+#EXTINF:-1 tvg-id="AMCLiving.es@SD",AMC Living
+http://edge02.cdn.omxx.net/live/es/es/unit/decasa/index.m3u8
+#EXTINF:-1 tvg-id="BeMad.es@SD",Be Mad (720p)
+http://edge02.cdn.omxx.net/live/es/es/unit/be_mad_hd/index.m3u8
+#EXTINF:-1 tvg-id="Energy.es@SD",Energy (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/energy/index.m3u8
+#EXTINF:-1 tvg-id="Somos.es@SD",Somos
+http://edge02.cdn.omxx.net/live/es/es/unit/somos/index.m3u8
+#EXTINF:-1 tvg-id="VinTV.es@SD",VinTV
+http://edge02.cdn.omxx.net/live/es/es/unit/enfamilia/index.m3u8
+#EXTINF:-1 tvg-id="XTRM.es@SD",XTRM (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8
+#EXTINF:-1 tvg-id="Historia.es@HD",Historia HD (576p)
+http://edge02.cdn.omxx.net/live/es/es/unit/historia/index.m3u8

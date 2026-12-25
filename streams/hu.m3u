@@ -44,10 +44,6 @@ https://stream.iptvservice.eu/hls/balatontv.m3u8
 https://stream.streaming4u.hu/BerenteTV/index.m3u8
 #EXTINF:-1 tvg-id="BudapestEuropaTelevizio.hu@SD",Budapest Európa Televízió (576p)
 https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="Cinemax2CentralEurope.hu@SD",Cinemax 2 Central Europe
-http://193.33.39.108:9009/play/a024
-#EXTINF:-1 tvg-id="CinemaxCentralEurope.hu@SD",Cinemax Central Europe
-http://193.33.39.108:9023/play/a01b
 #EXTINF:-1 tvg-id="CityTV.hu@SD",City TV
 https://citytv.hu/playlist.m3u8
 #EXTINF:-1 tvg-id="CsurgoTV.hu@SD",Csurgo TV (720p)
@@ -418,3 +414,5 @@ http://213.163.13.122:1559/udp/239.1.10.54:2000
 http://88.212.7.14/live/music_plus/index.m3u8
 #EXTINF:-1 tvg-id="DunaWorld.hu@HD",Duna World HD (1080p)
 http://edge02.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8
+#EXTINF:-1 tvg-id="JimJam.hu@Czechia",JimJam Czechia
+http://88.212.15.50/live/test_jim_jam/playlist.m3u8
